@@ -12,9 +12,13 @@ Analysis](https://img.shields.io/badge/Focus-Data%20Analysis-2563EB?style=for-th
 ![Status](https://img.shields.io/badge/Project-Completed-16A34A?style=for-the-badge)
 
 **Created by: Armin Khareghat**
-:::
 
-------------------------------------------------------------------------
+## 🎥 Project Explanation
+
+This section provides a detailed explanation of the Sales Analyzer project, covering data cleaning, sales performance analysis, Excel formulas, Pivot Tables, KPI calculations, and business insights.
+
+🔗 **[Watch Sales Analyzer Project Explanation](https://drive.google.com/file/d/1zB0NaZ2wV4ujCtGphiVXCsLG5CR4jqlA/view?usp=sharing)**
+
 
 ## 📌 Project Overview
 
